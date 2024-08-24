@@ -64,4 +64,5 @@ example: `"age INTEGER, height REAL, name TEXT"` matches with a `Person` class w
 
 
 When data is added into an empty block, a SQL table is created for that block.
+
 When the last data point in a block is removed, the corresponding SQL table is dropped.
