@@ -60,7 +60,7 @@ example: `"age INTEGER, height REAL, name TEXT"` matches with a `Person` class w
 `.blockSize` denotes the size of these blocks. Customize this value with the `PositionalDB` constructor.
 
 
-![diagram of grid created by PositionalDB](.png)
+![diagram of grid created by PositionalDB](positionaldb-blocks.png)
 
 
 When data is added into an empty block, a SQL table is created for that block.
