@@ -35,19 +35,26 @@ example: `"age INTEGER, height REAL, name TEXT"` matches with a `Person` class w
 
 `.add(data)` - Add data to db
 
+
 `.rem(data)` - Remove data from db
+
 `.rem(id, x?, y?)` - Remove data from db. If x and y are not provided, all [blocks](#PositionalDB-and-Blocks) must be searched 
 
 
 `.move(data, newX, newY)` - Move specified point to new coordinates. Returns the new data object.
-`.editWithId(id, newX, newY, prevX?, prevY?)` - Same as above but with id and optional `prevX` `prevY` params
+
+`.moveWithId(id, newX, newY, prevX?, prevY?)` - Same as above but with id and optional `prevX` `prevY` params
+
 
 `.edit(data, fields)` - Update data by merging it with `fields` object like so: `{...data, ...fields}` Returns the new data object.
+
 `.editWithId(id, fields, x?, y?)` - Same as above but with id and optional `x` `y` params
+
 
 `.getWithinRadius(x, y, radius)` - Get all points within circular area
 
 `.getWithinRect(x, y, width, height)` - Get all points within rectangular area. `x` and `y` params refer to the upper left corner of desired area.
+
 
 `.getAll()` - Get all points
 
